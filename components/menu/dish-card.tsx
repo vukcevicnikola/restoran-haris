@@ -38,7 +38,12 @@ export function DishCard({
   return (
     // On phones the photo is above the text: beside it, the text had too
     // little room. From sm, photo and text side by side.
-    <article className="flex h-full flex-col gap-4 border-b border-primary/15 py-5 sm:flex-row sm:items-center sm:gap-5">
+    <article className="relative flex h-full flex-col gap-4 border-b border-primary/15 py-5 sm:flex-row sm:items-center sm:gap-5">
+      {dish.number !== undefined && (
+        <span className="absolute top-5 right-0 z-10 flex size-11 items-center justify-center rounded-full bg-brand-maroon font-heading text-2xl text-brand-cream md:hidden">
+          {dish.number}
+        </span>
+      )}
       {dish.image && (
         // On phones the photo is 3/5 of the column wide and as tall as its
         // shape makes it, so there is no empty space around it; a tall glass
@@ -47,44 +52,37 @@ export function DishCard({
         // glass at the box's width would be several times as tall as a
         // crepe. Plates cut out with their background get a frame; cut-outs
         // with a transparent one stand on the page.
-        <div className="flex items-center gap-4 sm:contents">
-          {dish.number !== undefined && (
-            <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-brand-maroon font-heading text-2xl text-brand-cream sm:hidden">
-              {dish.number}
-            </span>
+        <div className="relative flex w-3/5 shrink-0 sm:h-28 sm:w-36 sm:items-center sm:justify-center lg:h-32 lg:w-44">
+          {/* Under the photo, which covers it as soon as it has loaded (even
+              before the page's JS runs); removed then to stop the pulse */}
+          {!loaded && (
+            <Skeleton className="absolute inset-0 rounded-2xl bg-muted/60" />
           )}
-          <div className="relative flex w-3/5 shrink-0 sm:h-28 sm:w-36 sm:items-center sm:justify-center lg:h-32 lg:w-44">
-            {/* Under the photo, which covers it as soon as it has loaded (even
-                before the page's JS runs); removed then to stop the pulse */}
-            {!loaded && (
-              <Skeleton className="absolute inset-0 rounded-2xl bg-muted/60" />
+          {/* Decorative: the name carries the meaning. The width and height
+              attributes from the import reserve its shape before it loads. */}
+          <Image
+            src={dish.image}
+            alt=""
+            sizes="(min-width: 64rem) 11rem, (min-width: 40rem) 9rem, 60vw"
+            loading={eager ? "eager" : undefined}
+            onLoad={() => setLoaded(true)}
+            className={cn(
+              "relative h-auto max-h-36 w-full sm:max-h-full sm:w-auto sm:max-w-full",
+              dish.transparent
+                ? "object-contain object-left"
+                : "rounded-2xl object-cover shadow-sm ring-1 ring-primary/10"
             )}
-            {/* Decorative: the name carries the meaning. The width and height
-                attributes from the import reserve its shape before it loads. */}
-            <Image
-              src={dish.image}
-              alt=""
-              sizes="(min-width: 64rem) 11rem, (min-width: 40rem) 9rem, 60vw"
-              loading={eager ? "eager" : undefined}
-              onLoad={() => setLoaded(true)}
-              className={cn(
-                "relative h-auto max-h-36 w-full sm:max-h-full sm:w-auto sm:max-w-full",
-                dish.transparent
-                  ? "object-contain object-left"
-                  : "rounded-2xl object-cover shadow-sm ring-1 ring-primary/10"
-              )}
-            />
-          </div>
+          />
         </div>
       )}
-      <div className="flex min-w-0 flex-1 gap-3 sm:gap-4">
+      <div
+        className={cn(
+          "flex min-w-0 flex-1 gap-3 sm:gap-4 md:flex-col md:gap-2",
+          dish.number !== undefined && !dish.image && "pr-14 md:pr-0"
+        )}
+      >
         {dish.number !== undefined && (
-          <span
-            className={cn(
-              "flex size-11 shrink-0 items-center justify-center rounded-full bg-brand-maroon font-heading text-2xl text-brand-cream sm:size-12 sm:text-2xl",
-              dish.image && "hidden sm:flex"
-            )}
-          >
+          <span className="hidden size-9 shrink-0 items-center justify-center rounded-full bg-brand-maroon font-heading text-xl text-brand-cream md:flex">
             {dish.number}
           </span>
         )}
