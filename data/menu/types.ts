@@ -22,8 +22,7 @@ export function meEn(me: string, en: string): L {
 
 export type Dish = {
   // The number printed next to the dish (pizzas, salads, crepes, pancakes,
-  // waffles). Not shown on the site (user, 2026-10-19); the import sorts
-  // numbered dishes by it.
+  // waffles). The import sorts numbered dishes by it.
   number?: number
   name: L
   // The ingredients, where the printed menu has them
