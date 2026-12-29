@@ -17,7 +17,7 @@ export const potaziSections: MenuSection[] = [
           "Šargarepa, krompir, luk, začini, grčki jogurt, krutoni, susam",
           "Carrot, potato, onion, spices, greek yoghurt, croutons, sesame"
         ),
-        price: 5,
+        price: 5.2,
         noPork: true,
         image: potaziPotazSargarepa,
         transparent: true,

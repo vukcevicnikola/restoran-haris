@@ -41,7 +41,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, tunjevina, krastavac, čeri paradajz, crveni luk",
           "Vegan cheese, tuna, cucumber, cherry tomatoes, red onion"
         ),
-        price: 9.2,
+        price: 10.4,
         image: slanaPosnaKrepa1,
       },
       {
@@ -50,7 +50,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, pečurke, kukuruz, paprika, paradajz, masline, rukola",
           "Vegan cheese, mushrooms, corn, peppers, tomato, olives, rocket"
         ),
-        price: 7.4,
+        price: 7.8,
         image: slanaPosnaKrepa2,
       },
       {
@@ -59,7 +59,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, losos, krastavac, paradajz",
           "Vegan cheese, salmon, cucumber, tomato"
         ),
-        price: 9.2,
+        price: 11.2,
         image: slanaPosnaKrepa3,
       },
       {
@@ -68,7 +68,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, posni majonez, kukuruz, avokado sos, soja, limun",
           "Vegan cheese, vegan mayonnaise, corn, avocado sauce, soy, lemon"
         ),
-        price: 8.8,
+        price: 9.4,
         image: slanaPosnaKrepa4,
       },
       {
@@ -80,7 +80,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, soja, masline, koktel sos, kisjeli krastavac",
           "Vegan cheese, soy, olives, cocktail sauce, pickles"
         ),
-        price: 8.8,
+        price: 9.2,
         image: slanaPosnaZapecenaKrepa5,
       },
     ],
@@ -95,7 +95,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, avokado sos, masline, pasulj, pomfrit",
           "Vegan cheese, avocado sauce, olives, beans, fries"
         ),
-        price: 6,
+        price: 7.2,
         image: sendvic1,
       },
       {
@@ -113,7 +113,7 @@ export const posniMeniSections: MenuSection[] = [
           "Biljni sir, pelat, pečurke, soja",
           "Vegan cheese, peeled tomatoes, mushrooms, soy"
         ),
-        price: 5.7,
+        price: 6.1,
         image: sendvic3,
       },
     ],
@@ -152,7 +152,7 @@ export const posniMeniSections: MenuSection[] = [
           "Pelat, biljni sir, tunjevina, kisjeli krastavac, kukuruz, čeri",
           "Peeled tomatoes, vegan cheese, tuna, pickles, corn, cherry tomatoes"
         ),
-        price: 9.4,
+        price: 10.8,
         image: pizzaPosna1,
       },
       {
@@ -176,7 +176,7 @@ export const posniMeniSections: MenuSection[] = [
           "Maline, kokos, crna čokolada bez šećera",
           "Raspberries, coconut, sugar-free dark chocolate"
         ),
-        price: 7.4,
+        price: 8.4,
         image: slatkaPosnaKrepa1,
       },
       {
@@ -185,7 +185,7 @@ export const posniMeniSections: MenuSection[] = [
           "Crna čokolada bez šećera, wellness keks, džem kajsija",
           "Sugar-free dark chocolate, Wellness biscuits, apricot jam"
         ),
-        price: 7.4,
+        price: 9.4,
         image: slatkaPosnaKrepa2,
       },
       {
@@ -194,7 +194,7 @@ export const posniMeniSections: MenuSection[] = [
           "Višnja, posna plazma, crna čokolada bez šećera",
           "Sour cherries, vegan Plazma biscuits, sugar-free dark chocolate"
         ),
-        price: 7.4,
+        price: 9.4,
         image: slatkaPosnaKrepa3,
       },
       {
@@ -203,13 +203,13 @@ export const posniMeniSections: MenuSection[] = [
           "Crna čokolada bez šećera, džem pomorandža, posna plazma",
           "Sugar-free dark chocolate, orange marmalade, vegan Plazma biscuits"
         ),
-        price: 7.4,
+        price: 9.4,
         image: slatkaPosnaKrepa4,
       },
       {
         name: meEn("Slatka posna krepa 5", "Sweet Lenten crepe 5"),
         description: meEn("Pekmez, šećer u prahu", "Fruit butter, icing sugar"),
-        price: 4.8,
+        price: 6.8,
         image: slatkaPosnaKrepa5,
       },
       {
@@ -224,7 +224,7 @@ export const posniMeniSections: MenuSection[] = [
           "Slatko šumske jagode, mix orašasto",
           "Wild strawberry preserve, mixed nuts"
         ),
-        price: 7.4,
+        price: 9.4,
         image: slatkaPosnaKrepa7,
       },
       {
@@ -233,7 +233,7 @@ export const posniMeniSections: MenuSection[] = [
           "Kikiriki puter, banana, crna čokolada bez šećera",
           "Peanut butter, banana, sugar-free dark chocolate"
         ),
-        price: 7.4,
+        price: 8.2,
         image: slatkaPosnaKrepa8,
       },
       {
@@ -242,7 +242,7 @@ export const posniMeniSections: MenuSection[] = [
           "Keks, jagode, crna čokolada bez šećera",
           "Biscuits, strawberries, sugar-free dark chocolate"
         ),
-        price: 7.4,
+        price: 8.2,
         image: slatkaPosnaKrepa9,
       },
     ],
@@ -275,7 +275,7 @@ export const posniMeniSections: MenuSection[] = [
           "Džem od šipka, banana, pistaći",
           "Rosehip jam, banana, pistachios"
         ),
-        price: 7.4,
+        price: 10.8,
         image: posniPenkejk3,
       },
       {
@@ -284,7 +284,7 @@ export const posniMeniSections: MenuSection[] = [
           "Javorov sirup, maline, badem",
           "Maple syrup, raspberries, almonds"
         ),
-        price: 7.6,
+        price: 10.8,
         image: posniPenkejk4,
       },
       {

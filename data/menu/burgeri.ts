@@ -17,7 +17,7 @@ export const burgeriSections: MenuSection[] = [
           "Penkejk, juneće meso, iceberg, burger sos, paradajz, pomfrit, čedar sir",
           "Pancake, beef, iceberg, burger sauce, tomato, french fries, cheddar cheese"
         ),
-        price: 9,
+        price: 10.6,
         noPork: true,
         image: burgeriBurger1,
         transparent: true,
@@ -28,7 +28,7 @@ export const burgeriSections: MenuSection[] = [
           "Penkejk, juneće meso, iceberg, crveni luk, majonez, BBQ, pomfrit, čedar sir",
           "Pancake, beef, iceberg, red onion, mayonnaise, BBQ, french fries, cheddar cheese"
         ),
-        price: 9,
+        price: 10.8,
         noPork: true,
         image: burgeriBurger2,
         transparent: true,

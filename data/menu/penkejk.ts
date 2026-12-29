@@ -20,7 +20,7 @@ export const penkejkSections: MenuSection[] = [
       {
         number: 60,
         name: meEn("Mliječna čokolada", "Milk chocolate"),
-        price: 5.6,
+        price: 6.8,
         image: penkejk60,
         transparent: true,
       },
@@ -40,14 +40,14 @@ export const penkejkSections: MenuSection[] = [
           "Bueno namaz, krem vanila, krem čokolada, cookies keks, bueno čokolada, mliječna čokolada, kinder jaje",
           "Bueno cream, vanilla cream, chocolate cream, cookies, bueno chocolate, milk chocolate, kinder egg"
         ),
-        price: 13.2,
+        price: 13.9,
         image: penkejk62,
         transparent: true,
       },
       {
         number: 63,
         name: meEn("Javorov sirup, orašasti plodovi", "Maple syrup, nuts"),
-        price: 9.2,
+        price: 12.8,
         image: penkejk63,
         transparent: true,
       },
@@ -57,7 +57,7 @@ export const penkejkSections: MenuSection[] = [
           "Pistaći čokolada, bijela čokolada, maline",
           "Pistachio chocolate, white chocolate, raspberries"
         ),
-        price: 9.8,
+        price: 10.4,
         image: penkejk64,
         transparent: true,
       },
@@ -67,7 +67,7 @@ export const penkejkSections: MenuSection[] = [
           "Crna čokolada, kikiriki puter, banana",
           "Dark chocolate, peanut butter, banana"
         ),
-        price: 9.2,
+        price: 10.4,
         image: penkejk65,
         transparent: true,
       },
@@ -77,7 +77,7 @@ export const penkejkSections: MenuSection[] = [
           "Malina namaz, jagode, sladoled jagoda, bijela čokolada, crna čokolada, kornet",
           "Raspberry cream, strawberries, strawberry ice cream, white chocolate, dark chocolate, cone"
         ),
-        price: 12.8,
+        price: 13.8,
         image: penkejk66,
         transparent: true,
       },
@@ -88,7 +88,7 @@ export const penkejkSections: MenuSection[] = [
           "Pistaći čokolada, bijela čokolada, maline, nar, pistaći sladoled, pistaći, kornet, šećer u prahu",
           "Pistachio chocolate, white chocolate, raspberries, pomogranate, pistachio ice cream, pistachios, cone, powdered sugar"
         ),
-        price: 13.4,
+        price: 14.9,
         image: penkejk67,
         transparent: true,
       },

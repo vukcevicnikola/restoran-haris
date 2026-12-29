@@ -18,7 +18,7 @@ export const salateSections: MenuSection[] = [
           "Njeguška pršuta, mocarela, iceberg, rukola, jagode, zelena jabuka, lješnik, suvo grožđe, vinegret sos",
           "Parma prosciutto, mozzarella, iceberg, rocket, strawberries, green apple, hazelnut, raisins, vinaigrette sauce"
         ),
-        price: 10.8,
+        price: 13.4,
         image: salate1,
         transparent: true,
       },
@@ -39,7 +39,7 @@ export const salateSections: MenuSection[] = [
           "Miks salata, krastavac, krutoni, pileći file, pančeta, parmezan, cezar sos, paradajz",
           "Mix salads, cucumber, croutons, chicken fillet, bacon, parmesan, caesar sauce, tomato"
         ),
-        price: 9.8,
+        price: 11.6,
       },
       {
         number: 4,
@@ -58,7 +58,7 @@ export const salateSections: MenuSection[] = [
           "Rukola, iceberg, čeri, pesto sos, mocarela",
           "Rocket, iceberg, cherries, pesto sauce, mozzarella"
         ),
-        price: 8.6,
+        price: 9.6,
         noPork: true,
       },
       {
@@ -68,7 +68,7 @@ export const salateSections: MenuSection[] = [
           "Burata, aceto balzamiko, njeguška pršuta, paradajz, hljebčići",
           "Burrata, aceto balsamic, parma prosciutto, tomato, bread"
         ),
-        price: 10.8,
+        price: 14.8,
         image: salate6,
         transparent: true,
       },

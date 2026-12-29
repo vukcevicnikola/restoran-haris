@@ -40,7 +40,7 @@ export const slatkeKrepeSections: MenuSection[] = [
       {
         number: 1,
         name: meEn("Mliječna čokolada", "Milk chocolate"),
-        price: 5,
+        price: 6.1,
         image: slatkeKrepe1,
         transparent: true,
       },
@@ -50,7 +50,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Mliječna čokolada, višnje, plazma",
           "Milk chocolate, cherries, plazma"
         ),
-        price: 7.8,
+        price: 9.6,
         image: slatkeKrepe2,
         transparent: true,
       },
@@ -60,7 +60,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bueno čokolada, krem vanila, maline",
           "Bueno chocolate, vanilla cream, raspberries"
         ),
-        price: 8,
+        price: 9.8,
         image: slatkeKrepe3,
         transparent: true,
       },
@@ -70,7 +70,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bueno čokolada, jagode, keks",
           "Bueno chocolate, strawberries, buiscuits"
         ),
-        price: 8,
+        price: 9.8,
         image: slatkeKrepe4,
         transparent: true,
       },
@@ -80,7 +80,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bijela čokolada, mliječna čokolada, oreo, banana, jagode",
           "White chocolate, milk chocolate, oreo, banana, strawberries"
         ),
-        price: 9.4,
+        price: 9.8,
         image: slatkeKrepe5,
         transparent: true,
       },
@@ -90,7 +90,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Pistaći čokolada, krem limeta, sladoled pistaći",
           "Pistachio chocolate, lime cream, pistachio ice cream"
         ),
-        price: 9.4,
+        price: 10.2,
         image: slatkeKrepe6,
         transparent: true,
       },
@@ -100,7 +100,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bueno namaz, bueno čokolada, bueno sladoled, karamelizovani kikiriki, jagode",
           "Bueno cream, bueno chocolate, bueno ice cream, caramelized peanuts, strawberries"
         ),
-        price: 10.6,
+        price: 13.2,
         image: slatkeKrepe7,
         transparent: true,
       },
@@ -120,7 +120,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Fil od jabuke, krem sir, šećer u prahu, cimet, med, posni keks",
           "Apple purree, cream cheese, powdered sugar, cinamon, honey, digestive biscuit"
         ),
-        price: 8.2,
+        price: 8.6,
         image: slatkeKrepe9,
         transparent: true,
       },
@@ -130,7 +130,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Mliječna čokolada, maline, plazma u mlijeku",
           "Milk chocolate, raspberries, Plazma with milk"
         ),
-        price: 9.2,
+        price: 9.6,
         image: slatkeKrepe10,
         transparent: true,
       },
@@ -141,7 +141,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Mille namaz, vanila krem, lisnato tijesto, malina, šećer u prahu",
           "Mille cream, vanilla cream, puff pastery, raspberries, powdered sugar"
         ),
-        price: 11.2,
+        price: 12.2,
         image: slatkeKrepe11,
         transparent: true,
       },
@@ -151,7 +151,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Kokos, bijela čokolada, maline",
           "Coconut, white chocolate, raspberries"
         ),
-        price: 8.2,
+        price: 8.9,
         image: slatkeKrepe12,
         transparent: true,
       },
@@ -161,7 +161,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Pistaći čokolada, maline",
           "Pistachio chocolate, raspberries"
         ),
-        price: 9.2,
+        price: 9.6,
         image: slatkeKrepe13,
         transparent: true,
       },
@@ -172,7 +172,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Pistaći čokolada, mliječna čokolada, kadaif, pistaći",
           "Pistachio chocolate, milk chocolate, kadaif, pistachios"
         ),
-        price: 11.8,
+        price: 12.8,
         image: slatkeKrepe14,
         transparent: true,
       },
@@ -182,7 +182,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Pistaći čokolada, bijela čokolada, plazma, višnje",
           "Pistachio chocolate, white chocolate, Plazma, cherries"
         ),
-        price: 9.2,
+        price: 9.7,
         image: slatkeKrepe15,
         transparent: true,
       },
@@ -192,7 +192,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Malina namaz, banana, mliječna čokolada",
           "Raspberry cream, banana, milk chocolate"
         ),
-        price: 9.2,
+        price: 9.4,
         image: slatkeKrepe16,
         transparent: true,
       },
@@ -202,7 +202,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Oreo u mlijeku, jagode, bueno čokolada",
           "Oreo in milk, strawberries, bueno chocolate"
         ),
-        price: 8.2,
+        price: 8.8,
         image: slatkeKrepe17,
         transparent: true,
       },
@@ -213,14 +213,14 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Mliječna čokolada, banana, čoko kuglice, višnje",
           "Milk chocolate, banana, choco balls, cherries"
         ),
-        price: 9.4,
+        price: 9.6,
         image: slatkeKrepe18,
         transparent: true,
       },
       {
         number: 19,
         name: meEn("Crna čokolada, maline", "Dark chocolate, raspberries"),
-        price: 9.2,
+        price: 9.6,
         image: slatkeKrepe19,
         transparent: true,
       },
@@ -231,7 +231,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bijela čokolada, mliječna čokolada, krem od vanile, krem od čokolade, čoko smoki, višnje",
           "White chocolate, milk chocolate, vanilla cream, chocolate cream, choco smoki, cherries"
         ),
-        price: 10.2,
+        price: 10.6,
         image: slatkeKrepe20,
         transparent: true,
       },
@@ -242,7 +242,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bijela čokolada, pistaći čokolada, kadaif, maline",
           "White chocolate, pistachio chocolate, kadaif, raspberries"
         ),
-        price: 10.2,
+        price: 10.8,
         image: slatkeKrepe21,
         transparent: true,
       },
@@ -253,7 +253,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bueno namaz, krem vanila, banana, jagode,cookie keks, mliječna čokolada, bijela čokolada, čoko kuglice,karamelizovani kikiriki, štangla mliječne čokolade, vafel rolnice sa čokoladom",
           "Bueno chocolate, vanilla cream, banana, strawberries, cookie, milk chocolate, white chocolate, choco balls, caramelized peanut, piece of milk chocolate, chocolate stuffed cigarilo"
         ),
-        price: 13.6,
+        price: 15.2,
         image: slatkeKrepe22,
         transparent: true,
       },
@@ -263,7 +263,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Krem od kokosa, maline, pistaći čokolada, bijela čokolada",
           "Coconut cream, raspberries, pistachio chocolate, white chocolate"
         ),
-        price: 9.6,
+        price: 9.8,
         image: slatkeKrepe23,
         transparent: true,
       },
@@ -273,7 +273,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Crna čokolada, višnje, sladoled vanila",
           "Dark chocolate, cherries, vanilla ice cream"
         ),
-        price: 9.2,
+        price: 9.9,
         image: slatkeKrepe24,
         transparent: true,
       },
@@ -284,7 +284,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Crna čokolada, Coffee krem, kakao, espresso, maline",
           "Black chocolate, Coffee cream, cocoa, espresso, raspberries"
         ),
-        price: 9.2,
+        price: 9.4,
         image: slatkeKrepe25,
         transparent: true,
       },
@@ -294,7 +294,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Pistaći namaz, bijela čokolada, pistaći, pistaći sladoled",
           "Pistachio cream, white chocolate, pistachio, pistachio ice cream"
         ),
-        price: 10.2,
+        price: 10.4,
         image: slatkeKrepe26,
         transparent: true,
       },
@@ -304,7 +304,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Bueno namaz, bueno čokolada, bijela čokolada, jagode",
           "Bueno cream, bueno chocolate, white chocolate, strawberries"
         ),
-        price: 10.2,
+        price: 10.4,
         image: slatkeKrepe27,
         transparent: true,
       },
@@ -314,7 +314,7 @@ export const slatkeKrepeSections: MenuSection[] = [
           "Malina namaz, jagode, pistaći, bijela čokolada, pistaći čokolada, kitkat",
           "Raspberry cream, strawberries, pistachios, white chocolate, pistachio chocolate, kitkat"
         ),
-        price: 13.6,
+        price: 15.6,
         image: slatkeKrepe28,
         transparent: true,
       },

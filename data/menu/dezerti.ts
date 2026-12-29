@@ -28,7 +28,7 @@ export const dezertiSections: MenuSection[] = [
           "Višnje, sladoled vanila, plazma",
           "Cherries, vanilla ice cream, plazma"
         ),
-        price: 5.2,
+        price: 5.6,
         image: visnjaVanilaKup,
         transparent: true,
       },
@@ -38,7 +38,7 @@ export const dezertiSections: MenuSection[] = [
           "Sladoled pistaći, čokolada pistaći, malina, slatki kornet",
           "Pistachio ice cream, pistachio chocolate, raspberry, sweet cornet"
         ),
-        price: 5.2,
+        price: 6.4,
         image: pistaciMalinaKup,
         transparent: true,
       },
@@ -48,7 +48,7 @@ export const dezertiSections: MenuSection[] = [
           "Kadaif, maline, pistaći čokolada, vanila sladoled",
           "Kadaif, raspberries, pistachio chocolate, vanilla ice cream"
         ),
-        price: 5.6,
+        price: 6.2,
         image: dubaiMalinaKup,
         transparent: true,
       },
@@ -58,7 +58,7 @@ export const dezertiSections: MenuSection[] = [
           "Kadaif, jagode, mliječna čokolada, vanila sladoled",
           "Kadaif, strawberries, milk chocolate, vanilla ice cream"
         ),
-        price: 5.6,
+        price: 6.6,
         image: dubaiJagodaKup,
         transparent: true,
       },
@@ -68,7 +68,7 @@ export const dezertiSections: MenuSection[] = [
           "Cookies sladoled, cookies keks, bueno čokolada, banane",
           "Cookies ice cream, cookies biscuit, bueno chocolate, bananas"
         ),
-        price: 5.6,
+        price: 6.6,
         image: cookiesKup,
         transparent: true,
       },
@@ -78,7 +78,7 @@ export const dezertiSections: MenuSection[] = [
           "Sladoled karamela, jagode, banane, toping karamela, karamelizovani kikiriki",
           "Caramel ice cream, strawberries, bananas, caramel topping, caramelized peanuts"
         ),
-        price: 5.6,
+        price: 6.6,
         image: karamelaKup,
         transparent: true,
       },
@@ -88,7 +88,7 @@ export const dezertiSections: MenuSection[] = [
           "Ferrero sladoled, bueno, mliječna i crna čokolada, cookies keks, šlag, čoko kuglice, roler",
           "Ferrero ice cream, bueno, milk and dark chocolate, cookies biscuit, whipped cream, choco balls, wafer roll"
         ),
-        price: 6.4,
+        price: 7.4,
         image: cokoKup,
         transparent: true,
       },
@@ -98,13 +98,13 @@ export const dezertiSections: MenuSection[] = [
           "Sladoled vanila, sladoled jagoda, oreo, šlag, šarene mrvice, kornet",
           "Vanilla ice cream, strawberry ice cream, oreo, whipped cream, sprinkles, cone"
         ),
-        price: 3.4,
+        price: 4.8,
         image: djecjiKup,
         transparent: true,
       },
       {
         name: meEn("Voćni kup", "Fruit cup"),
-        price: 6.2,
+        price: 8.9,
         image: vocniKup,
         transparent: true,
       },
@@ -116,7 +116,7 @@ export const dezertiSections: MenuSection[] = [
     dishes: [
       {
         name: meEn("Jagode sa šlagom", "Strawberries with whipped cream"),
-        price: 4.8,
+        price: 6.4,
         image: jagodeSaSlagom,
         transparent: true,
       },
@@ -125,13 +125,13 @@ export const dezertiSections: MenuSection[] = [
           "Voćna salata med i orasi",
           "Fruit salad with honey and walnuts"
         ),
-        price: 6.6,
+        price: 10.2,
         image: vocnaSalata,
         transparent: true,
       },
       {
         name: meEn("Voćna salata", "Fruit salad"),
-        price: 6.2,
+        price: 9.2,
         image: vocnaSalata,
         transparent: true,
       },
@@ -141,7 +141,7 @@ export const dezertiSections: MenuSection[] = [
           "Sladoled jagoda, sladoled vanila, sladoled ferero, banana, jagode, šlag",
           "Strawberry ice cream, vanilla ice cream, ferrero ice cream, banana, strawberries, whipped cream"
         ),
-        price: 6.4,
+        price: 8.8,
         image: bananaSplit,
         transparent: true,
       },

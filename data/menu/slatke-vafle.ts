@@ -39,7 +39,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Višnja, bueno čokolada, bueno sladoled",
           "Cherries, bueno chocolate bueno ice cream"
         ),
-        price: 8.8,
+        price: 9.2,
         image: slatkeVafle31,
         transparent: true,
       },
@@ -59,7 +59,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Krem vanila, mliječna čokolada, jagode, orašasti plodovi",
           "Vanila cream, milk chocolate, strawberries, nuts"
         ),
-        price: 9.8,
+        price: 10.8,
         image: slatkeVafle33,
         transparent: true,
       },
@@ -69,7 +69,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Mliječna čokolada, jagode, ferrero sladoled, oreo, smarties, čoko rolnice",
           "Milk chocolate, strawberries, ferrero ice cream, oreo smarties, choco rolls"
         ),
-        price: 11.6,
+        price: 14.8,
         image: slatkeVafle34,
         transparent: true,
       },
@@ -79,7 +79,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Mliječna čokolada, jagode, vanila sladoled",
           "Milk chocolate, strawberries, vanilla ice cream"
         ),
-        price: 9.4,
+        price: 10.2,
         image: slatkeVafle35,
         transparent: true,
       },
@@ -89,7 +89,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Svježe voće, vanila sladoled, mliječna čokolada",
           "Fresh fruits, vanilla ice cream, milk chocolate"
         ),
-        price: 9.8,
+        price: 10.2,
         image: slatkeVafle36,
         transparent: true,
       },
@@ -99,7 +99,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Bijela čokolada, pistaći, maline, pistaći sladoled",
           "White chocolate, pistachios, raspberries, pistachio ice cream"
         ),
-        price: 10.4,
+        price: 12.8,
         image: slatkeVafle37,
         transparent: true,
       },
@@ -109,7 +109,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Mliječna čokolada, malina namaz, maline, sladoled banana",
           "Milk chocolate, raspberry cream, raspberries, banana ice cream"
         ),
-        price: 10.4,
+        price: 11.6,
         image: slatkeVafle38,
         transparent: true,
       },
@@ -119,7 +119,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Pistaći čokolada, bijela čokolada, oreo, jagode",
           "Pistachio chocolate, white chocolate, oreo, strawberries"
         ),
-        price: 10.4,
+        price: 11.2,
         image: slatkeVafle39,
         transparent: true,
       },
@@ -130,7 +130,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Dva vafla, vanila sladoled, plazma, vanilla krem, banana, jagode, mliječna čokolada, bijela čokolada",
           "Two waffles, vanilla ice cream, Plazma, vanilla cream, banana, strawberries, milk chocolate, white chocolate"
         ),
-        price: 17.4,
+        price: 18.2,
         image: slatkeVafle40,
         transparent: true,
       },
@@ -140,7 +140,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Bueno namaz, bueno čokolada, kinder jajc, jagode",
           "Bueno cream, bueno chocolate, kinder egg, strawberries"
         ),
-        price: 12.8,
+        price: 13.8,
         image: slatkeVafle41,
         transparent: true,
       },
@@ -170,7 +170,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Fil od jabuke, cimet, vanila sladoled",
           "Apple purre, cinnamon, vanilla ice cream"
         ),
-        price: 9.2,
+        price: 9.6,
         image: slatkeVafle46,
         transparent: true,
       },
@@ -181,7 +181,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Pistaći čokolada, bijela čokolada, kadaif, pistaći, pistaći špageti sladoled",
           "Pistachio chocolate, white chocolate, kadaif, pistachios, pistachio spaghetti ice cream"
         ),
-        price: 10.6,
+        price: 15.9,
         image: slatkeVafle47,
         transparent: true,
       },
@@ -191,7 +191,7 @@ export const slatkeVafleSections: MenuSection[] = [
           "Mliječna čokolada, plazma, plazma sladoled, maline",
           "Milk chocolate, Plazma, Plazma ice cream, raspberries"
         ),
-        price: 10.8,
+        price: 11.2,
         image: slatkeVafle48,
         transparent: true,
       },

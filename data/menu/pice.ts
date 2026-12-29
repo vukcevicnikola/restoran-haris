@@ -37,13 +37,13 @@ export const piceSections: MenuSection[] = [
     dishes: [
       {
         name: meEn("Frapućino", "Frappuccino"),
-        price: 4.1,
+        price: 4.8,
         image: frapucino,
         transparent: true,
       },
       {
         name: meEn("Moka lješnik", "Mocha hazelnut"),
-        price: 4,
+        price: 4.8,
         image: mokaLjesnik,
         transparent: true,
       },
@@ -56,7 +56,7 @@ export const piceSections: MenuSection[] = [
           ["Karamela", "Caramel"],
           ["Vanila", "Vanilla"],
         ].map(([me, en]) => meEn(me, en)),
-        price: 4,
+        price: 4.4,
         image: ledenaKafa,
         transparent: true,
       },
@@ -69,31 +69,31 @@ export const piceSections: MenuSection[] = [
           ["Karamela", "Caramel"],
           ["Vanila", "Vanilla"],
         ].map(([me, en]) => meEn(me, en)),
-        price: 3.4,
+        price: 3.8,
         image: latteSaUkusima,
         transparent: true,
       },
       {
         name: meEn("Kapućino pistaći", "Pistachio cappuccino"),
-        price: 3.4,
+        price: 3.8,
         image: kapucinoPistaci,
         transparent: true,
       },
       {
         name: meEn("Čoko kapućino", "Choco cappuccino"),
-        price: 3.4,
+        price: 3.8,
         image: cokoKapucino,
         transparent: true,
       },
       {
         name: meEn("Affogato vanila", "Vanilla affogato"),
-        price: 4.1,
+        price: 4.7,
         image: affogatoVanila,
         transparent: true,
       },
       {
         name: meEn("Affogato pistaći", "Pistachio affogato"),
-        price: 4.4,
+        price: 4.9,
         image: affogatoPistaci,
         transparent: true,
       },
@@ -105,19 +105,19 @@ export const piceSections: MenuSection[] = [
     dishes: [
       {
         name: meEn("Plazma šejk", "Plazma shake"),
-        price: 4.1,
+        price: 5.6,
         image: plazmaSejk,
         transparent: true,
       },
       {
         name: meEn("Bounty šejk", "Bounty shake"),
-        price: 4.1,
+        price: 5.6,
         image: bountySejk,
         transparent: true,
       },
       {
         name: meEn("Snickers šejk", "Snickers shake"),
-        price: 4.1,
+        price: 5.6,
         image: snickersSejk,
         transparent: true,
       },
@@ -133,7 +133,7 @@ export const piceSections: MenuSection[] = [
           "Sladoled od banane, oreo, wellness keks",
           "Banana ice cream, oreo, wellness cookie"
         ),
-        price: 4.6,
+        price: 5.4,
         image: milksejkOreoBanana,
         transparent: true,
       },
@@ -143,7 +143,7 @@ export const piceSections: MenuSection[] = [
           "Sladoled cookies, kikiriki puter, bueno čokolada",
           "Cookies ice cream, peanut butter, bueno chocolate"
         ),
-        price: 4.6,
+        price: 5.4,
         image: milksejkKikirikiKeks,
         transparent: true,
       },
@@ -153,37 +153,37 @@ export const piceSections: MenuSection[] = [
           "Sladoled od jagode, mliječna čokolada",
           "Strawberry ice cream, milk chocolate"
         ),
-        price: 4.6,
+        price: 5.4,
       },
       {
         name: meEn("Pistaći", "Pistachio"),
-        price: 4.3,
+        price: 5.4,
         image: milksejkPistaci,
         transparent: true,
       },
       {
         name: meEn("Vanila", "Vanilla"),
-        price: 3.6,
+        price: 4.4,
       },
       {
         name: meEn("Jagoda", "Strawberry"),
-        price: 3.6,
+        price: 4.4,
       },
       {
         name: meEn("Banana", "Banana"),
-        price: 3.6,
+        price: 4.4,
       },
       {
         name: meEn("Ferrero", "Ferrero"),
-        price: 3.6,
+        price: 4.4,
       },
       {
         name: meEn("Bueno", "Bueno"),
-        price: 3.6,
+        price: 4.4,
       },
       {
         name: meEn("Karamela", "Caramel"),
-        price: 3.6,
+        price: 4.4,
       },
     ],
   },
@@ -202,13 +202,13 @@ export const piceSections: MenuSection[] = [
           ["Lubenica", "Watermelon"],
           ["Zelena jabuka", "Green Apple"],
         ].map(([me, en]) => meEn(me, en)),
-        price: 2.8,
+        price: 3.2,
         image: limunadaSaUkusom,
         transparent: true,
       },
       {
         name: meEn("Rumenko", "Rumenko"),
-        price: 3.6,
+        price: 4.8,
         image: rumenko,
         transparent: true,
       },
@@ -218,7 +218,7 @@ export const piceSections: MenuSection[] = [
           "Cijeđena pomorandža, vanila sladoled",
           "Orange juice, vanilla ice cream"
         ),
-        price: 4.6,
+        price: 5.6,
         image: kakaduVanila,
         transparent: true,
       },
@@ -230,13 +230,13 @@ export const piceSections: MenuSection[] = [
     dishes: [
       {
         name: meEn("Klasična topla čokolada", "Classic hot chocolate"),
-        price: 3.4,
+        price: 4.4,
         image: klasicnaToplaCokolada,
         transparent: true,
       },
       {
         name: meEn("Bijela čokolada", "White chocolate"),
-        price: 3.4,
+        price: 4.4,
         image: bijelaCokolada,
         transparent: true,
       },
@@ -245,7 +245,7 @@ export const piceSections: MenuSection[] = [
           "Bueno čokolada sa kikiriki puterom",
           "Bueno chocolate with peanut butter"
         ),
-        price: 3.8,
+        price: 4.8,
         image: buenoCokoladaKikiriki,
         transparent: true,
       },
@@ -254,7 +254,7 @@ export const piceSections: MenuSection[] = [
           "Mliječna čokolada sa jagodama",
           "Milk chocolate with strawberries"
         ),
-        price: 4.4,
+        price: 6.4,
         image: mlijecnaCokoladaJagode,
         transparent: true,
       },
@@ -263,7 +263,7 @@ export const piceSections: MenuSection[] = [
           "Čokolada “Hari's” sa oreom i sladoledom od vanile",
           "Special “Hari's” chocolate with oreo and vanilla ice cream"
         ),
-        price: 4.3,
+        price: 5.8,
         image: cokoladaHaris,
         transparent: true,
       },
@@ -272,7 +272,7 @@ export const piceSections: MenuSection[] = [
           "Bueno čokolada sa plazmom",
           "Bueno chocolate with plazma biscuit"
         ),
-        price: 4.2,
+        price: 5.2,
         image: buenoCokoladaPlazma,
         transparent: true,
       },
@@ -281,7 +281,7 @@ export const piceSections: MenuSection[] = [
           "Mliječna čokolada sa bademom i malinama",
           "Milk chocolate with almonds and raspberries"
         ),
-        price: 4.6,
+        price: 6.2,
         image: mlijecnaCokoladaBademMalina,
         transparent: true,
       },
@@ -290,7 +290,7 @@ export const piceSections: MenuSection[] = [
           "Bijela čokolada sa malinama i pistaćima",
           "White chocolate with raspberries and pistachios"
         ),
-        price: 4.6,
+        price: 6.2,
         image: bijelaCokoladaMalinaPistaci,
         transparent: true,
       },

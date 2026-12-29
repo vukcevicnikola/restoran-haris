@@ -18,7 +18,7 @@ export const slaneKrepeSections: MenuSection[] = [
       {
         number: 70,
         name: meEn("Šunka, gauda", "Ham, gouda cheese"),
-        price: 7.4,
+        price: 7.6,
       },
       {
         number: 71,
@@ -26,7 +26,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pančeta, šunka, gauda, pečurke, paradajz, sos od senfa",
           "Bacon, ham, gouda cheese, mushrooms, tomato, mustard sauce"
         ),
-        price: 10,
+        price: 10.3,
       },
       {
         number: 72,
@@ -34,7 +34,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pavlaka, mortadela, iceberg, pistaći sos, gauda",
           "Sour cream, mortadella, iceberg, pistachio sauce, gouda cheese"
         ),
-        price: 13.4,
+        price: 14.4,
         image: slaneKrepe72,
         transparent: true,
       },
@@ -44,7 +44,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pileći file, gauda, kukuruz, pileća salata, susam",
           "Chicken fillet, goude cheese, corn, chicken salad, sesame"
         ),
-        price: 10.8,
+        price: 10.9,
         noPork: true,
       },
       {
@@ -53,7 +53,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Mocarela, pileći file, sušeni paradajz, miks salata",
           "Mozzarella, chicken fillet, dried tomato, mix salad"
         ),
-        price: 10.2,
+        price: 11.4,
         noPork: true,
       },
       {
@@ -62,7 +62,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pileći file, pečurke, gauda, rukola, tartar sos",
           "Chicken fillet, mushrooms, gouda cheese, rocket, tartar sauce"
         ),
-        price: 10.8,
+        price: 11.8,
         noPork: true,
       },
       {
@@ -72,7 +72,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Cjepkana svinjetina, gauda, pečurke, pančeta, paprika, paradajz, sos od senfa, miks zelenih salata, pomfrit",
           "Chopped pork, gouda cheese, mushrooms, bacon, pepper, tomato, mustard sauce, mix of green salads, french fries"
         ),
-        price: 14.2,
+        price: 14.4,
         image: slaneKrepe77,
         transparent: true,
       },
@@ -83,7 +83,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Feta sir, paradajz, krastavac, masline, paprika, crveni luk, origano, maslinovo ulje",
           "Feta cheese, tomato, cucumber, olives, pepper, red onion, oregano, olive oil"
         ),
-        price: 9.6,
+        price: 9.8,
         noPork: true,
       },
       {
@@ -93,7 +93,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pileći file, gauda, kukuruz, paradajz, kajmak",
           "Chicken fillet, gouda cheese, corn, tomato, kaymak"
         ),
-        price: 10.6,
+        price: 11.2,
         noPork: true,
         image: slaneKrepe79,
         transparent: true,
@@ -105,7 +105,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Gauda, pileći file, kajmak, pavlaka, parmezan, susam, kisjeli krastavac",
           "Gouda cheese, chicken fillet, cream, sour cream, parmesan, sesame, pickles"
         ),
-        price: 11.2,
+        price: 12.2,
         noPork: true,
       },
       {
@@ -115,7 +115,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Gauda, pavlaka, juneće meso, kečap, koktel sos, čedar, čeri paradajz i crveni luk",
           "Gouda, sour cream, beef, ketchup, cocktail sauce, cedar, cherry tomatoes and red onion"
         ),
-        price: 13.6,
+        price: 13.8,
         noPork: true,
         image: slaneKrepe81,
         transparent: true,
@@ -127,7 +127,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Šunka, svinjska pršuta, kulen, sušeni paradajz, mocarela, pečena crvena paprika, rukola, vinegret sos, parmezan, pesto sos, med, zelena jabuka, pomorandža",
           "Ham, pork prosciutto, kulen, dried tomato, mozzarella, roasted red pepper, rocket, vinaigrette sauce, parmesan, pesto sauce, honey, green apple, orange"
         ),
-        price: 13.8,
+        price: 16.4,
         image: slaneKrepe82,
         transparent: true,
       },
@@ -138,7 +138,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Cjepkana svinjetina, gauda, feta sir, tartar sos, pančeta, čeri",
           "Chopped pork, gouda cheese, feta cheese, tartar sauce, bacon, cherry tomatoes"
         ),
-        price: 13.2,
+        price: 13.4,
         image: slaneKrepe83,
         transparent: true,
       },
@@ -149,7 +149,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Njeguška pršuta, gauda, čeri paradajz, rukola, vinegret sos",
           "Parma prosciutto, gouda, cherry tomato, rocket, vinaigrette sauce"
         ),
-        price: 10.4,
+        price: 11.4,
       },
       {
         number: 86,
@@ -158,7 +158,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pileći file, gauda, rukola, feta sir, ajvar",
           "Chicken fillet, gouda cheese, rocket, feta cheese, ajvar"
         ),
-        price: 10.6,
+        price: 11.8,
         noPork: true,
       },
       {
@@ -168,7 +168,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Cjepkana svinjetina, pančeta, paradajz, crni luk, BBQ sos, čedar sos",
           "Chopped pork, bacon, tomato, onion, BBQ sauce, cheddar sauce"
         ),
-        price: 11.2,
+        price: 11.4,
       },
       {
         number: 88,
@@ -177,7 +177,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Pileći file, krem sir, gauda, karamelizovani luk, čeri paradajz",
           "Chicken fillet, cream cheese, gouda cheese, caramelized onion, cherry tomato"
         ),
-        price: 13.4,
+        price: 14.4,
         noPork: true,
       },
       {
@@ -187,7 +187,7 @@ export const slaneKrepeSections: MenuSection[] = [
           "Cjepkana svinjetina, gauda, čedar sir, karamelizovani luk, čeri paradajz",
           "Chopped pork, gouda cheese, cheddar cheese, caramelized onion, cherry tomato"
         ),
-        price: 13.4,
+        price: 13.8,
       },
     ],
   },
